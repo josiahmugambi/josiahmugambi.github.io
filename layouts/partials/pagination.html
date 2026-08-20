@@ -1,0 +1,2 @@
+{{ with .Paginator }}{{ if gt .TotalPages 1 }}<nav class="pagination wrap">{{ with .Prev }}<a href="{{ .URL }}">← Newer</a>{{ end }}<span>Page {{ .PageNumber }} of {{ .TotalPages }}</span>{{ with .Next }}<a href="{{ .URL }}">Older →</a>{{ end }}</nav>{{ end }}{{ end }}
+

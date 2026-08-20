@@ -1,0 +1,2 @@
+{{ define "main" }}<section class="wrap listing"><h1>Tags</h1>{{ range .Data.Terms.Alphabetical }}<p><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a> ({{ .Count }})</p>{{ end }}</section>{{ end }}
+

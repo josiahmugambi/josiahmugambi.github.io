@@ -1,0 +1,2 @@
+{{ define "main" }}<section class="wrap listing"><h1>{{ .Title }}</h1>{{ range .Pages.ByDate.Reverse }}<article><time>{{ .Date.Format "2 Jan 2006" }}</time><h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2></article>{{ end }}</section>{{ end }}
+

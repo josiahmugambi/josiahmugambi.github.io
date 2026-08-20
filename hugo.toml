@@ -1,0 +1,43 @@
+baseURL = 'https://mugambi.co.ke/'
+locale = 'en'
+title = 'josiah mugambi'
+timeZone = 'Asia/Riyadh'
+enableRobotsTXT = true
+disableKinds = ['section']
+
+[pagination]
+  pagerSize = 10
+  path = 'page'
+
+[permalinks]
+  posts = '/:slug/'
+  tags = '/tag/:slug/'
+
+[taxonomies]
+  tag = 'tags'
+
+[params]
+  description = 'Creating Opportunity | Technology | Fitness'
+  cover = '/content/images/2022/09/lucas-favre-JnoNcfFwrNA-unsplash.jpg'
+  author = 'Josiah Mugambi'
+  authorSlug = 'josiah-mugambi'
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[security]
+  allowContent = ['^text/html$']
+
+[outputs]
+  home = ['HTML', 'RSS']
+  taxonomy = ['HTML']
+  term = ['HTML']
+
+[outputFormats.RSS]
+  mediaType = 'application/rss+xml'
+  baseName = 'index'
+  path = 'rss'
+  noUgly = true
+
+[mediaTypes.'application/rss+xml']
+  suffixes = ['html']

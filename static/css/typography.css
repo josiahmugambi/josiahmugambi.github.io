@@ -1,0 +1,26 @@
+@font-face {
+  font-family: "Literata";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/fonts/literata-latin-variable.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Literata";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/fonts/literata-latin-italic-variable.woff2") format("woff2");
+}
+
+.post h1,
+.post .dek,
+.post .content {
+  font-family: "Literata", Georgia, serif;
+  font-optical-sizing: auto;
+}
+
+.post .content {
+  line-height: 1.72;
+}

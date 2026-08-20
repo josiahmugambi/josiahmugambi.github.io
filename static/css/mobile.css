@@ -1,0 +1,17 @@
+@media (max-width: 700px) {
+  .nav {
+    display: block;
+    padding: 18px 0;
+    text-align: center;
+  }
+
+  .brand {
+    display: block;
+  }
+
+  .nav nav {
+    justify-content: center;
+    gap: 16px;
+    margin-top: 8px;
+  }
+}

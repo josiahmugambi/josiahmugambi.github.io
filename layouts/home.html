@@ -1,0 +1,6 @@
+{{ define "main" }}
+<section class="hero" style="background-image:linear-gradient(#0007,#0007),url('{{ site.Params.cover }}')"><div class="wrap"><h1>{{ site.Title }}</h1><p>{{ site.Params.description }}</p></div></section>
+<section class="wrap cards">{{ $p := where site.RegularPages "Section" "posts" }}{{ range (.Paginate $p).Pages }}{{ $page := . }}
+<article class="card">{{ with .Params.feature_image }}<a href="{{ $page.RelPermalink }}"><img src="{{ . }}" alt=""></a>{{ end }}<div><time>{{ .Date.Format "2 Jan 2006" }}</time><h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2><p>{{ with .Params.excerpt }}{{ . }}{{ else }}{{ .Plain | truncate 180 }}{{ end }}</p>{{ with .Params.tags }}<p class="tags">{{ delimit . " · " }}</p>{{ end }}</div></article>
+{{ end }}</section>{{ partial "pagination.html" . }}
+{{ end }}

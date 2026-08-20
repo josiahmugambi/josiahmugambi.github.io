@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://mugambi.co.ke/sitemap.xml
+
