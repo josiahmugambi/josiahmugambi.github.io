@@ -2,3 +2,6 @@
 /resources/_gen/
 .DS_Store
 /.hugo_build.lock
+
+# Local pointer to the private STATE.md (never public)
+.thrive-state
